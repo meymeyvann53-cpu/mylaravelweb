@@ -1,0 +1,20 @@
+
+/* Splash Cursor - background layer */
+.splash-cursor {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1 !important;
+    pointer-events: none !important;
+    overflow: hidden;
+}
+
+/* WebGL Canvas */
+.splash-cursor__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none !important;
+}
