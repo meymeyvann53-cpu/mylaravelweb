@@ -272,7 +272,7 @@ a {
     position: sticky;
     top: 0;
     isolation: isolate;
-    overflow: hidden;
+    overflow: visible;
     background: #12345A !important;
 }
 /* Canvas background */
